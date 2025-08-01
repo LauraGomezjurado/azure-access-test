@@ -1,0 +1,14 @@
+{
+  "story": "Laura cannot open her expected shares in azimalssa.",
+  "userDisplayName": "Laura Gonzalez",
+  "userPrincipal":   "sc-zl8700813@microsoft.com",
+
+  "subscriptionId":  "945c7baa-328a-4400-945a-f8bf02c3fcdb",
+  "resourceGroup":   "AzureHack",
+  "storageAccount":  "azimalssa",
+
+  "fileShares": [
+    "ssaponas-t-laura",
+    "kori-t-laura"
+  ]
+}

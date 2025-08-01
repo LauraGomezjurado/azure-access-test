@@ -1,0 +1,45 @@
+### Diagnosis:
+Based on the provided metadata, the user `sc-zl8700813@microsoft.com` (Laura) cannot access the expected shares because they are not currently assigned the necessary permissions. Specifically:
+
+1. **Share: `kori-t-anjalizope`**
+   - Laura (`sc-zl8700813@microsoft.com`) is not listed in either the `current_permissions` or `planned_permissions`. Therefore, Laura is not intended to have access to this share.
+
+2. **Share: `kori-t-laurago`**
+   - Laura is listed in the `planned_permissions` but not in the `current_permissions`. This indicates that Laura is supposed to have access to this share but has not yet been granted the required role.
+
+3. **Share: `ssaponas-t-laurago`**
+   - Laura is listed in the `planned_permissions` but not in the `current_permissions`. Similar to the previous share, Laura is supposed to have access but has not been granted the required role.
+
+### Minimal Fix:
+To grant Laura access to the shares where she is listed in the `planned_permissions` (`kori-t-laurago` and `ssaponas-t-laurago`), assign her the `Storage File Data Privileged Contributor` role for these shares.
+
+#### **Using Azure CLI:**
+Run the following commands to assign the role:
+
+```bash
+# Assign role for share 'kori-t-laurago'
+az role assignment create \
+  --assignee sc-zl8700813@microsoft.com \
+  --role "Storage File Data Privileged Contributor" \
+  --scope "/subscriptions/<subscription-id>/resourceGroups/<resource-group>/providers/Microsoft.Storage/storageAccounts/azimalssa/fileServices/default/shares/kori-t-laurago"
+
+# Assign role for share 'ssaponas-t-laurago'
+az role assignment create \
+  --assignee sc-zl8700813@microsoft.com \
+  --role "Storage File Data Privileged Contributor" \
+  --scope "/subscriptions/<subscription-id>/resourceGroups/<resource-group>/providers/Microsoft.Storage/storageAccounts/azimalssa/fileServices/default/shares/ssaponas-t-laurago"
+```
+
+Replace `<subscription-id>` and `<resource-group>` with the appropriate values for your Azure environment.
+
+#### **Using Azure Portal:**
+1. Navigate to the **Storage Account** `azimalssa`.
+2. Go to **File shares** and select the share `kori-t-laurago`.
+3. Click on **Access Control (IAM)** and add a role assignment:
+   - Role: `Storage File Data Privileged Contributor`
+   - Assign access to: `User`
+   - Select: `sc-zl8700813@microsoft.com`
+4. Repeat the same steps for the share `ssaponas-t-laurago`.
+
+### Verification:
+After applying the fix, Laura should be able to access the shares `kori-t-laurago` and `ssaponas-t-laurago`. She is not intended to access `kori-t-anjalizope`, so no action is required for that share.

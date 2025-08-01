@@ -1,0 +1,336 @@
+FILE SHARE PERMISSIONS (from Azure):
+Querying actual permissions from Azure...
+
+  1/28. kori-t-anjalizope
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-anjalizope'...
+✅ Found 2 role assignment(s) for file share 'kori-t-anjalizope'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-js904764@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-js904764@microsoft.com
+
+  2/28. kori-t-ecolindiaz
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-ecolindiaz'...
+✅ Found 2 role assignment(s) for file share 'kori-t-ecolindiaz'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-ek7246583@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-ek7246583@microsoft.com
+
+  3/28. kori-t-gbarnes
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-gbarnes'...
+✅ Found 2 role assignment(s) for file share 'kori-t-gbarnes'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-rc8961658@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-rc8961658@microsoft.com
+
+  4/28. kori-t-hannahguan
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-hannahguan'...
+✅ Found 2 role assignment(s) for file share 'kori-t-hannahguan'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-tz3379035@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-tz3379035@microsoft.com
+
+  5/28. kori-t-kellyv
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-kellyv'...
+✅ Found 2 role assignment(s) for file share 'kori-t-kellyv'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-ea6885359@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-ea6885359@microsoft.com
+
+  6/28. kori-t-laurago
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-laurago'...
+✅ Found 1 role assignment(s) for file share 'kori-t-laurago'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-zl8700813@microsoft.com
+
+  7/28. kori-t-lead
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-lead'...
+✅ Found 2 role assignment(s) for file share 'kori-t-lead'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-an3405337@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-an3405337@microsoft.com
+
+  8/28. kori-t-matheusk
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-matheusk'...
+✅ Found 2 role assignment(s) for file share 'kori-t-matheusk'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-wb8806438@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-wb8806438@microsoft.com
+
+  9/28. kori-t-meganwang
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-meganwang'...
+✅ Found 2 role assignment(s) for file share 'kori-t-meganwang'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-mu9185154@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-mu9185154@microsoft.com
+
+  10/28. kori-t-naagarwal
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-naagarwal'...
+✅ Found 2 role assignment(s) for file share 'kori-t-naagarwal'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-xs9689351@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-xs9689351@microsoft.com
+
+  11/28. kori-t-nehashukla
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-nehashukla'...
+✅ Found 2 role assignment(s) for file share 'kori-t-nehashukla'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-hy3487366@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-hy3487366@microsoft.com
+
+  12/28. kori-t-reedahuda
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-reedahuda'...
+✅ Found 2 role assignment(s) for file share 'kori-t-reedahuda'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-wc8751435@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-wc8751435@microsoft.com
+
+  13/28. kori-t-rkarnik
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-rkarnik'...
+✅ Found 2 role assignment(s) for file share 'kori-t-rkarnik'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-cb151008@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-cb151008@microsoft.com
+
+  14/28. kori-t-snsriram
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'kori-t-snsriram'...
+✅ Found 2 role assignment(s) for file share 'kori-t-snsriram'
+     👥 Current permissions:
+       - sc-ny2743544@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-nz2603715@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - sc-ny2743544@microsoft.com
+       - sc-nz2603715@microsoft.com
+
+  15/28. ssaponas-t-anjalizope
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-anjalizope'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-anjalizope'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-js904764@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-js904764@microsoft.com
+
+  16/28. ssaponas-t-ecolindiaz
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-ecolindiaz'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-ecolindiaz'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-ek7246583@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-ek7246583@microsoft.com
+
+  17/28. ssaponas-t-gbarnes
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-gbarnes'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-gbarnes'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-rc8961658@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-rc8961658@microsoft.com
+
+  18/28. ssaponas-t-hannahguan
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-hannahguan'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-hannahguan'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-tz3379035@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-tz3379035@microsoft.com
+
+  19/28. ssaponas-t-kellyv
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-kellyv'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-kellyv'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-ea6885359@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-ea6885359@microsoft.com
+
+  20/28. ssaponas-t-laurago
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-laurago'...
+✅ Found 1 role assignment(s) for file share 'ssaponas-t-laurago'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-zl8700813@microsoft.com
+
+  21/28. ssaponas-t-lead
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-lead'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-lead'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-an3405337@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-an3405337@microsoft.com
+
+  22/28. ssaponas-t-matheusk
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-matheusk'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-matheusk'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-wb8806438@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-wb8806438@microsoft.com
+
+  23/28. ssaponas-t-meganwang
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-meganwang'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-meganwang'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-mu9185154@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-mu9185154@microsoft.com
+
+  24/28. ssaponas-t-naagarwal
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-naagarwal'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-naagarwal'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-xs9689351@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-xs9689351@microsoft.com
+
+  25/28. ssaponas-t-nehashukla
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-nehashukla'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-nehashukla'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-hy3487366@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-hy3487366@microsoft.com
+
+  26/28. ssaponas-t-reedahuda
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-reedahuda'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-reedahuda'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-wc8751435@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-wc8751435@microsoft.com
+
+  27/28. ssaponas-t-rkarnik
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-rkarnik'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-rkarnik'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-cb151008@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-cb151008@microsoft.com
+
+  28/28. ssaponas-t-snsriram
+🔐 Checking Azure CLI authentication...
+🎯 Setting subscription context...
+📁 Getting file share permissions for 'ssaponas-t-snsriram'...
+✅ Found 2 role assignment(s) for file share 'ssaponas-t-snsriram'
+     👥 Current permissions:
+       - SC-ho258@microsoft.com (Storage File Data Privileged Contributor)
+       - sc-nz2603715@microsoft.com (Storage File Data Privileged Contributor)
+     📋 Planned permissions:
+       - SC-ho258@microsoft.com
+       - sc-nz2603715@microsoft.com

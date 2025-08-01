@@ -1,0 +1,48 @@
+[
+  {
+    "index": 1,
+    "share_name": "kori-t-anjalizope",
+    "current_permissions": [
+      {
+        "user": "sc-ny2743544@microsoft.com",
+        "role": "Storage File Data Privileged Contributor"
+      },
+      {
+        "user": "sc-js904764@microsoft.com",
+        "role": "Storage File Data Privileged Contributor"
+      }
+    ],
+    "planned_permissions": [
+      "sc-ny2743544@microsoft.com",
+      "sc-js904764@microsoft.com"
+    ]
+  },
+  {
+    "index": 6,
+    "share_name": "kori-t-laurago",
+    "current_permissions": [
+      {
+        "user": "sc-ny2743544@microsoft.com",
+        "role": "Storage File Data Privileged Contributor"
+      }
+    ],
+    "planned_permissions": [
+      "sc-ny2743544@microsoft.com",
+      "sc-zl8700813@microsoft.com"
+    ]
+  },
+  {
+    "index": 20,
+    "share_name": "ssaponas-t-laurago",
+    "current_permissions": [
+      {
+        "user": "SC-ho258@microsoft.com",
+        "role": "Storage File Data Privileged Contributor"
+      }
+    ],
+    "planned_permissions": [
+      "SC-ho258@microsoft.com",
+      "sc-zl8700813@microsoft.com"
+    ]
+  }
+]

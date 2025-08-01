@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You are an expert Azure support assistant."
+  },
+  {
+    "role": "user",
+    "content": "Laura cannot open her expected shares in azimalssa.\n\nUser principal: **sc-zl8700813@microsoft.com**\nStorage account: **azimalssa**\n\nTasks:\n1. Diagnose why the user lacks access, using ONLY the metadata.\n2. Provide the minimal fix (CLI or portal).\n\nMetadata follows:\n```json\n[\n  {\n    \"index\": 1,\n    \"share_name\": \"kori-t-anjalizope\",\n    \"current_permissions\": [\n      {\n        \"user\": \"sc-ny2743544@microsoft.com\",\n        \"role\": \"Storage File Data Privileged Contributor\"\n      },\n      {\n        \"user\": \"sc-js904764@microsoft.com\",\n        \"role\": \"Storage File Data Privileged Contributor\"\n      }\n    ],\n    \"planned_permissions\": [\n      \"sc-ny2743544@microsoft.com\",\n      \"sc-js904764@microsoft.com\"\n    ]\n  },\n  {\n    \"index\": 6,\n    \"share_name\": \"kori-t-laurago\",\n    \"current_permissions\": [\n      {\n        \"user\": \"sc-ny2743544@microsoft.com\",\n        \"role\": \"Storage File Data Privileged Contributor\"\n      }\n    ],\n    \"planned_permissions\": [\n      \"sc-ny2743544@microsoft.com\",\n      \"sc-zl8700813@microsoft.com\"\n    ]\n  },\n  {\n    \"index\": 20,\n    \"share_name\": \"ssaponas-t-laurago\",\n    \"current_permissions\": [\n      {\n        \"user\": \"SC-ho258@microsoft.com\",\n        \"role\": \"Storage File Data Privileged Contributor\"\n      }\n    ],\n    \"planned_permissions\": [\n      \"SC-ho258@microsoft.com\",\n      \"sc-zl8700813@microsoft.com\"\n    ]\n  }\n]\n```"
+  }
+]
